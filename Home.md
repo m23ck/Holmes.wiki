@@ -4,7 +4,9 @@
 
 **Clone the repo:** https://github.com/m23ck/Holmes
 
-`cd Holmes`,
+`cd Holmes`
+
 `npm start`
+
 
 For now, all this app does is display your input back in the console window.
